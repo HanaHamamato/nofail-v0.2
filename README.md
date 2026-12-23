@@ -21,8 +21,6 @@ this is the upgraded version of [nofail 0.1](https://github.com/HanaHamamato/nof
 pip install git+https://github.com/HanaHamamato/nofail-v0.2
 ```
 
-already have 0.1? use `pip install --upgrade` with the same link.
-
 ## start
 
 ```python
